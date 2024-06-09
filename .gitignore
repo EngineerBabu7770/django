@@ -10,6 +10,8 @@
 /day_2/.venv
 ./day_3/.venv
 /day_3/.venv
+./day_4/.venv
+/day_4/.venv
 .env
 .env.*
 !.env.sample
